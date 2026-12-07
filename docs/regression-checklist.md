@@ -39,3 +39,8 @@ Last checked: October 29, 2026 in local in-app Chromium. Screenshot review cover
 Not verified: actual Safari/iPhone rendering, VoiceOver, public hosting propagation or App Store availability. Native app code was not changed or rebuilt. The native app's privacy URL currently points to `ndcountdown/index.html`; the new homepage provides a prominent Privacy Policy link, but changing the app URL directly to `privacy.html` is outside this website-only change.
 
 When behavior changes, update all five translations together and repeat the affected checks. Website language availability must not be described as app language availability.
+
+## ND ZenTap
+
+- Verify the product page in every app language. Check that the sound library, tempo and timer, silent haptics, ambient sounds, Studio, progress, widgets and lifetime Pro are described. Play each of the three sound previews.
+- Check the language selector on product, support and privacy pages at phone and tablet widths, in both orientations and appearances. Verify arrow spacing, keyboard focus and layout with enlarged text.

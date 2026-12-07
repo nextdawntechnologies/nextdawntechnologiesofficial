@@ -19,7 +19,15 @@ for (const section of sections) {
 document.documentElement.lang = language;
 document.title = document.querySelector('.locale:not([hidden]) h1').textContent + ' — ND ZenTap';
 const player = document.querySelector('audio');
-document.querySelector('.locale:not([hidden]) button')?.addEventListener('click', () => {
-  player.currentTime = 0;
-  player.play().catch(() => { player.controls = true; });
-});
+for (const button of document.querySelectorAll('.locale:not([hidden]) [data-sound]')) {
+  button.addEventListener('click', () => {
+    const source = button.dataset.sound + '.wav';
+    if (player.getAttribute('src') !== source) player.src = source;
+    player.currentTime = 0;
+    player.play().catch(error => {
+      if (error.name === 'AbortError') return;
+      button.after(player);
+      player.controls = true;
+    });
+  });
+}
