@@ -51,3 +51,53 @@ header select {
   .samples button { flex-direction:row; text-align:start; padding:.4rem 1rem; }
   .samples img { width:4rem; height:4rem; }
 }
+
+/* A playable instrument, framed by the concentric waves of a strike. */
+.resonator {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  width: min(100%, 29rem);
+  justify-self: center;
+  aspect-ratio: 1;
+  padding: 6% 10%;
+  border: 0;
+  color: var(--accent);
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 17%, transparent), transparent 71%);
+}
+.resonator::before, .resonator::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 8%;
+  border: 1px solid color-mix(in srgb, var(--accent) 33%, transparent);
+  border-radius: 50%;
+}
+.resonator::after { inset: 17%; }
+.hero .resonator picture { width: 100%; }
+.tap-label {
+  display: inline-block;
+  padding: .35em 1em;
+  border-radius: 2em;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: .875rem;
+  font-weight: 600;
+}
+.listen-link { text-decoration-thickness: 1px; }
+@media (max-width: 42rem) {
+  .resonator { width: min(85%, 19rem); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .resonator.struck::before { animation: resonance .65s ease-out; }
+  .resonator.struck picture { animation: strike .35s ease-out; }
+  @keyframes resonance {
+    from { transform: scale(.65); opacity: 1; }
+    to { transform: scale(1.17); opacity: 0; }
+  }
+  @keyframes strike {
+    20% { transform: scale(.94) rotate(-2deg); }
+    65% { transform: scale(1.015); }
+  }
+}

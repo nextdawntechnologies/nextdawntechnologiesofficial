@@ -44,3 +44,4 @@ When behavior changes, update all five translations together and repeat the affe
 
 - Verify the product page in every app language. Check that the sound library, tempo and timer, silent haptics, ambient sounds, Studio, progress, widgets and lifetime Pro are described. Play each of the three sound previews.
 - Check the language selector on product, support and privacy pages at phone and tablet widths, in both orientations and appearances. Verify arrow spacing, keyboard focus and layout with enlarged text.
+- Play the wooden fish directly from the hero with touch or keyboard. With reduced motion enabled, audio should still play without the strike or ripple animation.

@@ -21,6 +21,11 @@ document.title = document.querySelector('.locale:not([hidden]) h1').textContent 
 const player = document.querySelector('audio');
 for (const button of document.querySelectorAll('.locale:not([hidden]) [data-sound]')) {
   button.addEventListener('click', () => {
+    if (button.classList.contains('resonator')) {
+      button.classList.remove('struck');
+      void button.offsetWidth;
+      button.classList.add('struck');
+    }
     const source = button.dataset.sound + '.wav';
     if (player.getAttribute('src') !== source) player.src = source;
     player.currentTime = 0;
