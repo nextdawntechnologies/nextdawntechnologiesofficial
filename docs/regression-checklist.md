@@ -56,6 +56,6 @@ Content reference: the Cocos project in `mingame/puzzlebox`. Game names and one-
 - Every language and page: no horizontal overflow at 320, 375, 430, 744, 834, 1024, 1194 and 1440 px, light and dark, and at 150% text size on 375 and 834 px.
 - With Reduce Motion on, the box and tubes change state without animation.
 - Don't mention daily challenges; the app has no entry point for them. Update the US price in `steps` and `priceNote` if it changes.
-- When the app is released, set `APP_STORE_URL` at the top of `site.js`; both "coming soon" labels become download buttons.
+- `APP_STORE_URL` at the top of `site.js` drives both download buttons (if empty, they show "coming soon" instead). It was set from the App Store Connect ID before release; once the app is live, check that it opens the product page. Both buttons stay on one line at 320 px in every language.
 
 Last checked: December 15, 2026 in the desktop app's built-in Chromium. Not verified: Safari on a real iPhone or iPad, VoiceOver, public hosting.

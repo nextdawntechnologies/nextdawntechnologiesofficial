@@ -1,5 +1,5 @@
-// App 上架后把商店链接填在这里，首页会自动把「即将上架」换成下载按钮。
-const APP_STORE_URL = '';
+// App Store 地址。留空时，首页的下载按钮会换成「即将上架」。
+const APP_STORE_URL = 'https://apps.apple.com/app/id6845346863';
 
 const GROUPS = {
   logic: ['minesweeper', 'nonogram', 'starbattle', 'onestroke', 'numberlink', 'slitherlink', 'bridges', 'tents', 'boxpush', 'pipes'],
@@ -50,7 +50,7 @@ function shell() {
     <div class="pitch">
       <h1 data-t="headline"></h1>
       <p class="lead" data-t="intro"></p>
-      <div class="actions"><a class="button" href="#try" data-t="tryIt"></a><span class="store"></span></div>
+      <div class="actions"><a class="button${APP_STORE_URL ? ' quiet' : ''}" href="#try" data-t="tryIt"></a><span class="store"></span></div>
     </div>
     <div class="box">
       <div class="stage" tabindex="0" role="application"></div>

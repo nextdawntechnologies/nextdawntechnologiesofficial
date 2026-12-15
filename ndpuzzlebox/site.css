@@ -72,6 +72,7 @@ select {
 .pitch .lead { max-width: 29em; margin-top: 1.3rem; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.4rem; margin-top: 2rem; }
 .store em { font-style: normal; color: var(--ink-2); }
+.button.quiet { background: var(--card); color: var(--teal); box-shadow: inset 0 0 0 1px var(--line); }
 .stage { position: relative; aspect-ratio: 1.1; width: auto; margin-inline: -1rem min(-3.5vw, -1rem); -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 .stage:focus-visible { border-radius: 28px; outline-offset: -2px; }
 .stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
@@ -248,4 +249,5 @@ footer small { color: var(--ink-2); font-size: .9rem; }
   header .wrap { gap: 0 .4rem; width: calc(100% - 24px); } select { max-width: 7.4rem; padding: 0 1.7rem 0 .75rem; background-position: right .7rem center; font-size: .92rem; }
   :lang(ja) #brand b { font-size: .78rem; }
   .contact .button { font-size: .82rem; }
+  .panel .store .button { padding-inline: 1em; font-size: .9rem; }
 }
