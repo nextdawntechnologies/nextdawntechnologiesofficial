@@ -45,3 +45,17 @@ When behavior changes, update all five translations together and repeat the affe
 - Verify the product page in every app language. Check that the sound library, tempo and timer, silent haptics, ambient sounds, Studio, progress, widgets and lifetime Pro are described. Play each of the three sound previews.
 - Check the language selector on product, support and privacy pages at phone and tablet widths, in both orientations and appearances. Verify arrow spacing, keyboard focus and layout with enlarged text.
 - Play the wooden fish directly from the hero with touch or keyboard. With reduced motion enabled, audio should still play without the strike or ripple animation.
+
+## ND PuzzleBox (`ndpuzzlebox/`)
+
+Content reference: the Cocos project in `mingame/puzzlebox`. Game names and one-paragraph rules in `languages.js` are copied from the app's `assets/resources/i18n/*.json` (`game.*.name`, `howto.*.p1`); trial and purchase wording follows `native/engine/ios/PBStore.swift`. Covers, icon and all phone/tablet screenshots come from the app. Languages match the app: en, zh-Hans, zh-Hant, es, ja, ko, ru.
+
+- Hero box (`box.js`): tiles drop in once, tapping a tile in line with the gap slides it, any other tile flips, and the caption opens that game. Arrow keys work when the box has focus. Without WebGL2 the static `art/box.webp` is shown.
+- Water Sort (`water.js`): all four puzzles can be solved. Tapping during a pour jumps to the result and must still detect a win on the final pour. Undo, Restart and Next Puzzle work.
+- Library: each filter shows only its group (10 + 7 + 4 + 3 = 24), and quick repeated filter taps leave all cards intact. Every card opens its rules sheet.
+- Every language and page: no horizontal overflow at 320, 375, 430, 744, 834, 1024, 1194 and 1440 px, light and dark, and at 150% text size on 375 and 834 px.
+- With Reduce Motion on, the box and tubes change state without animation.
+- Don't mention daily challenges; the app has no entry point for them. Update the US price in `steps` and `priceNote` if it changes.
+- When the app is released, set `APP_STORE_URL` at the top of `site.js`; both "coming soon" labels become download buttons.
+
+Last checked: December 15, 2026 in the desktop app's built-in Chromium. Not verified: Safari on a real iPhone or iPad, VoiceOver, public hosting.
